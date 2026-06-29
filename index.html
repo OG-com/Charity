@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>All one Aid</title>
+</head>
+<body>
+    <header>
+     <h1 class="head"><i class="fa-solid fa-handshake" style="color: rgb(38, 206, 200);"></i>ALL ONE AID FOUNDATION</h1>
+   <button class="menu-btn" onclick="toggleSidebar()"><i class="fa-solid fa-bars" style="color: rgb(0, 0, 0);"></i></button>
+</header>
+<nav id="sidebar" class="sidebar">
+    <ul>
+    <li><i class="fa-regular fa-house" style="color: rgb(40, 140, 183);"></i><a href="#Home" onclick="closeSider()">Home</a></li>
+    <li><i class="fa-solid fa-star-of-life" style="color: rgb(40, 140, 183);"></i><a href="#Services" onclick="closeSidebar()">Services</a></li>
+    <li><i class="fa-regular fa-calendar-days" style="color: rgb(40, 140, 183);"></i><a href="#Event" onclick="closeSidebar()">Event</a></li>
+    <li><i class="fa-solid fa-circle-info" style="color: rgb(40, 140, 183);"></i><a href="#About" onclick="closeSidebar()">About</a></li>
+    <li><i class="fa-solid fa-address-book" style="color: rgb(40, 140, 183);"></i><a href="#Contact" onclick="closeSidebar()">Contact</a></li>
+    <li><i class="fa-solid fa-hand-holding-heart" style="color: rgb(40, 140, 183);"></i><a href="#Donate" onclick="closeSidebar()">Donate</a></li>
+    </ul>
+</nav>
+
+    <section id="Home" class="hero">
+        <img id="slider" src="images.jpeg" alt="slider">
+        <div class="content">
+            <h2>Welcome to All One Aid Foundation</h2>
+            <p>Upendo Rehabilitation Centre<br>Disability Is not In ability</p>
+        </div>
+    </section>
+    
+    
+    <section id="About" class="about">
+        <h2>About Us</h2>
+        <p>
+            We are a non profity charity organization dedicated to support
+            vulnerable children and communities. Through education support, food program,
+            and communities development,we strive to create positive change and improve lives.
+            Our goal is to build a future where every child has opportunity to grow, learn, and succeed.
+        </p>
+    </section>
+
+    <section class="mission">
+        <h2>Our mission</h2>
+        <p>
+            To bring hope and improve the quality of life for vulnerable children
+            by providing education, healthcare, food assistance and community support.
+            We are committed to creating opportunities that empower people, promote dignity,
+            and build a brighter future for all.
+        </p>
+    </section>
+    <section id="Services" class="service">
+        <div class="pro">
+            <h2>Our Programs</h2>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-book"></i>
+            <h3>Education Support</h3>
+            <p>Providing school supplies such books, pencils, pens etc</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-sharp-duotone fa-solid fa-heart-pulse" style="--fa-primary-color: rgb(207, 31, 31); --fa-primary-opacity: 0.89; --fa-secondary-color: rgb(207, 31, 31); --fa-secondary-opacity: 0.77;"></i>
+            <h3>Healthcare</h3>
+            <p>Supporting access to healthcare services.</p>
+        </div>
+
+        <div class="card">
+     <i class="fa-solid fa-hand-holding-heart"></i>
+     <h3>Food Assistance</h3>
+     <p>Providing food support to vulnerable families</p>
+        </div>
+    </section>
+
+    <section id="Event" class="event">
+        <h2>Our Gallery</h2>
+        <div class="gal-grid">
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img22.jpg" alt="img">
+                </div>
+            </div>
+
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img21.jpg" alt="img2">
+                </div>
+            </div>
+
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img24.jpg" alt="img3">
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="gal-grid">
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img27.jpg" alt="img">
+                </div>
+            </div>
+
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img26.jpg" alt="img2">
+                </div>
+            </div>
+
+            <div class="gal-card">
+                <div class="img">
+                    <img src="img25.jpg" alt="img3">
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Donate" class="donate">
+        <h2>Support Our cause</h2>
+        <P>Your donation helps provide education, food, healthcare, and hope to children and families in need.</P>
+        
+        <div class="container">
+        <form id="donateForm">
+            <div class="input-box">
+                <input type="text" name="fname" required>
+                <label for="fname">Full name</label>
+            </div>
+            <div class="option">
+            <select id="payMethod" onchange="showForm()">
+                <option value="">Select Payment Method</option>
+                <option value="M-Pesa">M-Pesa</option>
+                <option value="Airtel Money">Airtel Money</option>
+                <option value="Tigo Pesa">Tigo Pesa</option>
+                <option value="HaloPesa">HaloPesa</option>
+                <option value="card">Bank Card</option>
+                </select>
+                <div id="mobileForm" class="mob">
+                    <h3>Mobile Money Payment</h3>
+                    <div class="input-box">
+                    <input type="text" name="number" required>
+                    <label for="number">Phone Number</label>
+                    </div>
+
+                    <div class="input-box">
+                        <input type="number" name="amount" required>
+                        <label for="amount">Amount</label>
+                    </div>
+                    <button type="button" class="btn" onclick="payNow()">Pay Now</button>
+                </div>
+
+                <div class="car-form" id="cardForm">
+                    <h3>Card Payment</h3>
+                    <div class="input-box">
+                        <input type="text" placeholder="Card Number">
+                    </div>
+                    <div class="input-box">
+                        <input type="text" placeholder="Card Holder Name">
+                    </div>
+                    <div class="input-box">
+                        <input type="text" placeholder="Expiry Date(MM/YY)">
+                    </div>
+                    <div class="input-box">
+                        <input type="number" placeholder="Amount">
+                    </div>
+                    <button type="submit" class="btn" onclick="payNow()">Pay Now</button>
+                </div>
+            </select>
+        </form>
+        </div>
+       <div class="popup" id="successPopup">Thank you for your donation</div>
+    </section>
+    <footer>
+        <div class="all">
+            <h2>ALL ONE AID FOUNDATION</h2>
+            <P>Helping children through education, food, clothing, and healthcare</P>
+
+        </div>
+
+        <div id="Contact" class="contact">
+            <h2>Contact Us</h2>
+            <p><i class="fa-solid fa-location-dot"></i>Dar es salaam,Tanzania</p>
+            <p><i class="fa-regular fa-envelope"></i>info@allaid.org.com</p>
+            <p><i class="fa-solid fa-phone-volume"></i>+255 70000000</p>
+        </div>
+        
+
+        <div class="social">
+            <h2>Follow us</h2>
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/upendo_rehabilitation_centre"><i class="fa-brands fa-instagram" style="color: rgb(211, 32, 32);"></i></a>
+            <a href="https://www.whatsapp.com/"><i class="fa-brands fa-square-whatsapp" style="color: rgb(63, 183, 53);"></i></a>
+            <a href=""><i class="fa-brands fa-square-x-twitter" style="color: rgb(0, 0, 0);"></i></a>
+        </div>
+
+        <div class="cpr">
+            &copy;2026 All One Aid Foundation All right reserved
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="f.js"></script>
+    <script src="s.js"></script>
+</body>
+</html>
